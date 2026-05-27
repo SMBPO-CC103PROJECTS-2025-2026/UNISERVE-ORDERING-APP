@@ -1,0 +1,14 @@
+ORDER ID: ORD1779675884378
+CUSTOMER: yanji
+DATE: 2026-05-25 10:24:44
+STATUS: PROCESSING
+===================================
+Small Churro: 0 pc(s)
+Large Churro: 1 pc(s)
+Small Topping: Rainbow sprinkles
+Large Topping: None
+Small Drizzle: Pandan
+Large Drizzle: None
+Instructions: abo drizzle
+TOTAL: PHP 20.00
+===================================

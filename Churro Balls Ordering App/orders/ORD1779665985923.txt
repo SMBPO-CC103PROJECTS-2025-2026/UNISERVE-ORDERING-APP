@@ -1,0 +1,14 @@
+ORDER ID: ORD1779665985923
+CUSTOMER: qwerty
+DATE: 2026-05-25 07:39:45
+STATUS: PROCESSING
+===================================
+Small Churro: 2 pc(s)
+Large Churro: 2 pc(s)
+Small Topping: Mini Marshmallows
+Large Topping: Mini Marshmallows
+Small Drizzle: Chocolate
+Large Drizzle: Milk
+Instructions: wag na mag balls churros nalang
+TOTAL: PHP 60.00
+===================================

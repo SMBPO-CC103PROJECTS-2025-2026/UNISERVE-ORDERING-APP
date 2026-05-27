@@ -1,0 +1,154 @@
+Product: Small Size Churro	 Quantity: 4	 Product: Large Size churro	 Quantity: 5
+Drizzle and Toppings small: Chocolate and Rainbow sprinkles
+	| Drizzle and Toppings large: Milk and Mini Marshmallows	|
+Special Instructions: 
+Total amount: 140.00	| Location of the customer: qwertProduct: Small Size Churro	 Quantity: 5	 Product: Large Size churro	 Quantity: 5
+Drizzle and Toppings small: Milk and Mini Marshmallows
+Drizzle and Toppings large: Ube and Mini Marshmallows	|
+Special Instructions: 
+Total amount: 150.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456790
+Name: qwerty
+
+Product: Small Size Churro	 Quantity: 10	 Product: Large Size churro	 Quantity: 8
+Drizzle and Toppings small: Pandan and None
+Drizzle and Toppings large: Milk and Rainbow sprinkles
+Special Instructions: 
+Total amount: 260.00
+User Information: 
+Location of the customer: kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 6 | Product: Large Size churro | Quantity: 7
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Chocolate and None
+Special Instructions: 
+Total amount: 200.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 6 | Product: Large Size churro | Quantity: 7
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Chocolate and None
+Special Instructions: 
+Total amount: 200.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 8 | Product: Large Size churro | Quantity: 9
+Drizzle and Toppings small: Milk and Rainbow sprinkles
+Drizzle and Toppings large: Milk and Mini Marshmallows
+Special Instructions: 
+Total amount: 260.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 6 | Product: Large Size churro | Quantity: 5
+Drizzle and Toppings small: Pandan and Rainbow sprinkles
+Drizzle and Toppings large: Chocolate and None
+Special Instructions: 
+Total amount: 160.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 6 | Product: Large Size churro | Quantity: 5
+Drizzle and Toppings small: Chocolate and None
+Drizzle and Toppings large: Chocolate and Rainbow sprinkles
+Special Instructions: 
+Total amount: 160.00
+User Information: 
+Location of the customer: Kalibo
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 9 | Product: Large Size churro | Quantity: 5
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Pandan and None
+Special Instructions: 
+Total amount: 190.00
+User Information: 
+Location of the customer: Kalibio
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 9 | Product: Large Size churro | Quantity: 9
+Drizzle and Toppings small: Milk and Rainbow sprinkles
+Drizzle and Toppings large: Milk and Rainbow sprinkles
+Special Instructions: Gusto tinapay pwde ba
+Total amount: 270.00
+User Information: 
+Location of the customer: kalibo
+Phone Number: 09123456789
+Name: Denniz Gabriel F Dela Cruz
+
+Product: Small Size Churro | Quantity: 8 | Product: Large Size churro | Quantity: 7
+Drizzle and Toppings small: Milk and Rainbow sprinkles
+Drizzle and Toppings large: Milk and None
+Special Instructions: 
+Total amount: 220.00
+User Information: 
+Location of the customer: Kaliboe
+Phone Number: 09123456789
+Name: qwerty
+
+Product: Small Size Churro | Quantity: 7 | Product: Large Size churro | Quantity: 7
+Drizzle and Toppings small: Milk and None
+Drizzle and Toppings large: Chocolate and Mini Marshmallows
+Special Instructions: Gusto kop tinapay
+Total amount: 210.00
+User Information: 
+Location of the customer: kalibo
+Phone Number: 09123456789
+Name: Denniz Gabriel F Dela Cruz
+
+Product: Small Size Churro | Quantity: 4 | Product: Large Size churro | Quantity: 3
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Chocolate and Mini Marshmallows
+Special Instructions: Gusto ko mas maraming chocolate
+Total amount: 100.00
+User Information: 
+Location of the customer: FLORES SHOP
+Phone Number: 09502765619
+Name: Honey
+
+Product: Small Size Churro | Quantity: 4 | Product: Large Size churro | Quantity: 3
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Chocolate and Mini Marshmallows
+Special Instructions: Gusto ko mas maraming chocolate
+Total amount: 100.00
+User Information: 
+Location of the customer: FLORES SHOP
+Phone Number: 09502765619
+Name: Honey
+
+Product: Small Size Churro | Quantity: 4 | Product: Large Size churro | Quantity: 3
+Drizzle and Toppings small: Chocolate and Mini Marshmallows
+Drizzle and Toppings large: Chocolate and Mini Marshmallows
+Special Instructions: Gusto ko konti lang drizzles.
+Total amount: 100.00
+User Information: 
+Location of the customer: FLORES SHIOP
+Phone Number: 09502765619
+Name: Honey
+
+Product: Small Size Churro | Quantity: 4 | Product: Large Size churro | Quantity: 3
+Drizzle and Toppings small: Ube and None
+Drizzle and Toppings large: Ube and None
+Special Instructions: meow meow nigga
+Total amount: 100.00
+User Information: 
+Location of the customer: ASU Kalibo,Aklan
+Phone Number: 09123456789
+Name: Honey Madrigal
+

@@ -1,0 +1,14 @@
+ORDER ID: ORD1779760065314
+CUSTOMER: Honey
+DATE: 26-47-2026 09:47:45
+STATUS: PROCESSING
+============================
+Small Churro: 3 pc(s)
+Large Churro: 2 pc(s)
+Small Topping: Mini Marshmallows
+Large Topping: Mini Marshmallows
+Small Drizzle: Chocolate
+Large Drizzle: Chocolate
+Instructions: 
+TOTAL: PHP 70.00
+============================

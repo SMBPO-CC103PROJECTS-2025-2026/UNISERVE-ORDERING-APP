@@ -1,0 +1,14 @@
+ORDER ID: ORD1779612309880
+CUSTOMER: Honey
+DATE: 2026-05-24 16:45:09
+STATUS: PROCESSING
+===================================
+Small Churro: 2 pc(s)
+Large Churro: 4 pc(s)
+Large Topping: Rainbow sprinkles
+Small Topping: Mini Marshmallows
+Large Drizzle: Milk
+Small Drizzle: Milk
+Instructions: Purok 5, Bulwang, Numancia, Aklan 5604. Sa may ukay-ukayan banda
+TOTAL: PHP 100.00
+===================================

@@ -1,0 +1,14 @@
+ORDER ID: ORD1779664828352
+CUSTOMER: Denniz
+DATE: 2026-05-25 07:20:28
+STATUS: PROCESSING
+===================================
+Small Churro: 2 pc(s)
+Large Churro: 4 pc(s)
+Small Topping: Rainbow sprinkles
+Large Topping: Mini Marshmallows
+Small Drizzle: Milk
+Large Drizzle: Chocolate
+Instructions: 
+TOTAL: PHP 100.00
+===================================
